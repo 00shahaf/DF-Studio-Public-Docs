@@ -1,6 +1,6 @@
 # Fart Box — Privacy Policy
 
-**Last updated: 18 November 2026**
+**Last updated: 5 December 2026**
 
 Fart Box has no account, no sign-in, and no server of its own. Nothing you do
 in the app is sent to us, because there is no "us" to send it to.
@@ -27,6 +27,9 @@ the feature off releases it immediately.
 
 ## Camera
 
+Two features use the camera, and only while their screen is open. Leaving the
+screen releases it.
+
 **Ghost Farters** shows the camera's live view while you play it, so you can
 hunt for a cartoon ghost drawn over the picture.
 
@@ -34,8 +37,17 @@ hunt for a cartoon ghost drawn over the picture.
   photographed, recorded or saved**, and nothing is sent anywhere.
 - The app does not look at what is in the picture. Farty's position comes from
   how you turn the phone (its motion sensors), not from the camera.
-- The camera is only on while the Ghost Farters screen is open, and is
-  released when you leave it.
+
+**Turd Cam** is a selfie camera: it shows the front camera's view, and takes a
+photo when you press the button.
+
+- A photo you take stays on your phone. It is kept only until you take
+  another or leave the screen, unless you choose **Save**, which puts it in
+  your phone's own gallery (Pictures/Turd Cam), where it is yours to keep or
+  delete.
+- **It is never uploaded.** The app has no server. A photo only leaves your
+  phone if you choose **Share** and pick where to send it yourself.
+- The app does not look at what is in the picture.
 
 ## Recording your own sounds
 
@@ -122,7 +134,8 @@ treatment of users it identifies as children.
 
 - Refuse the microphone permission, or withdraw it later in your phone's
   settings. Every other part of the app works without it.
-- Refuse the camera permission the same way. Only Ghost Farters needs it.
+- Refuse the camera permission the same way. Only Ghost Farters and Turd Cam
+  need it.
 - Delete any recording by holding its slot.
 - Reset or delete your Advertising ID in your phone's settings.
 - Uninstall the app, which removes everything it has stored.
