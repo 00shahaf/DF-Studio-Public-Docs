@@ -1,6 +1,6 @@
 # Mahjong Worlds — Privacy Policy
 
-**Last updated: 29 December 2026**
+**Last updated: 30 December 2026**
 
 ## In short
 
@@ -38,7 +38,7 @@ The "Privacy policy" button in Settings opens this page in your web browser.
 
 The game shows ads from Google AdMob (Google LLC, or Google Ireland Limited in the UK and EU): a single banner at the bottom of the screen. There are no full-screen or video ads that interrupt a game.
 
-To show ads, measure them and prevent fraud, Google may collect your phone's advertising ID, your IP address and the approximate location that can be worked out from it, information about your device (such as model, operating system and language), diagnostic information about how the ad software performs, and how you interact with the ads. The game does not give Google your games or statistics.
+To show ads, measure them and prevent fraud, Google may collect your phone's advertising ID, your IP address and the approximate location that can be worked out from it, information about your device (such as model, operating system and language), diagnostic information about how the game and the ad software perform (such as crash logs, launch time and energy use), and how you use the game and its ads (such as launches and taps). The game does not give Google your games or statistics.
 
 In the UK, the European Economic Area, Switzerland and other places where the law requires it, the game asks for your consent before any ad is requested, using Google's consent form. Where the law gives you that choice, including in some US states, you can change your mind at any time with "Ad privacy choices" in the game's Settings. Wherever you live, you can reset or delete your advertising ID in your phone's settings (on Android: Settings > Privacy > Ads, or Settings > Google > Ads), which also turns off personalised ads.
 
